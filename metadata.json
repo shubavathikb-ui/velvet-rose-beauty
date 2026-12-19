@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Rose Beauty Studio",
+  "description": "A luxury women-only beauty parlour and bridal artistry sanctuary on MG Road, Kochi, Kerala offering bespoke skincare, hair treatments, gel nail artistry, and bridal transformations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
